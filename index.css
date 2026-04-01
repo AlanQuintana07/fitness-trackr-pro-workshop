@@ -1,0 +1,109 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f3f3f3;
+  color: #111;
+}
+
+/* LAYOUT */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 24px;
+  font-size: 20px;
+  color: teal;
+  text-decoration: underline;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: 64px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 42px;
+  margin-top: 40px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+/* LIST */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+li a {
+  color: teal;
+  text-decoration: none;
+}
+
+li a:hover {
+  text-decoration: underline;
+}
+
+/* FORM */
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* LABELS */
+label {
+  font-size: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* INPUTS */
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #999;
+  background-color: #e6e6e6;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dcdcdc;
+}
+
+/* SPACING FIXES */
+p {
+  font-size: 18px;
+}
